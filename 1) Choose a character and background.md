@@ -1,6 +1,6 @@
 # Choose a character and background
 
-1. Find your background image and rocket spite
+1. Find your background image and rocket spite <br>
 ![Exanple Rocket](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/rr-rocket.png "Rocket")
 ![Example Background](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/rr-backdrop.jpg "Space Backdrop")
 
