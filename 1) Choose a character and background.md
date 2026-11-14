@@ -20,7 +20,6 @@
    ![Backdrop Texture Type](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.07.43.png) <br>
 2. In the **Hierarchy** Panel, add a UI (Canvas) > Image
    ![Add Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.15.39.png) <br>
-3. 
 
 
    
