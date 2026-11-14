@@ -21,7 +21,7 @@
 2. In the **Hierarchy** Panel, add a UI (Canvas) > Image
    ![Add Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.15.39.png) <br>
 3. In the **Hierarchy** Panel, rename the image item to "Background". **Hiint right-click**
-   ![Rename image](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.15.39.png) <br>
+   ![Rename image](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.23.02.png) <br>
 
 5. 
 
