@@ -25,6 +25,9 @@
 4. Select your Background image in the **Hierarchy** Panel. In the **Inspector** panel stretch the background canvas
    ![Stretch Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.38.05.png) <br>
 5. Set the margins to 0
+   ![Background Margins](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.44.11.png) <br>
+
+7. 
 
 
    
