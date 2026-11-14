@@ -30,6 +30,7 @@
    ![Background Render Mode ](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.50.57.png) <br>
 7. Drag your ```Main Camera``` from the ***Hierarchy** Panel to the **Inspector** Panel - into the ```Render Camera``` slot
    ![Background Render Camera](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2020.33.27.png) <br>
+8. Test out your background by dragging your rocket from the **Project** Panel to the **Hierarchy** Panel.  You should see the rocket - it should not be hiding behind the background.
 
 
 
