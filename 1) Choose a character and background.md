@@ -32,6 +32,9 @@
    ![Background Render Camera](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2020.33.27.png) <br>
 8. Test out your background by dragging your rocket from the **Project** Panel to the **Hierarchy** Panel.  You should see the rocket - it should not be hiding behind the background.
    ![Background Render Camera](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2021.42.41.png) <br>
+9. In the **Hierarchy** panel, click on Canvas > Background. From your **Project** panel, drag your background image to the **Inspector**. Drop the image into ``Source Image``
+   ![Background Render Camera](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2021.42.41.png) <br>
+
 
 
 
