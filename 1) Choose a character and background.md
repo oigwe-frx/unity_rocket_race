@@ -26,8 +26,9 @@
    ![Stretch Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.38.05.png) <br>
 5. Set the margins to 0
    ![Background Margins](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.44.11.png) <br>
+6. To ensure our background image is truly in the back, we need to change the canvas's **Render Mode**
+   ![Background Render ](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.44.11.png) <br>
 
-7. 
 
 
    
