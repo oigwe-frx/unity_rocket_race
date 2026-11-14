@@ -24,7 +24,7 @@
    ![Rename image](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.23.02.png) <br>
 4. Select your Background image in the **Hierarchy** Panel. In the **Inspector** panel stretch the background canvas
    ![Stretch Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.38.05.png) <br>
-5. Set the margins to 0
+5. Set the margins to 0 <br>
     ![Background Margins](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.44.11.png) <br>
 8. To ensure our background image is truly in the back, we need to change the canvas's **Render Mode**
    ![Background Render ](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.44.11.png) <br>
