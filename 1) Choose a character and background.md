@@ -11,8 +11,14 @@
 
 ## Upload to Unity
 
-1. Drag ans drop your images into the **Project** Pane
+1. Drag and drop your images into the **Project** Pane
   ![After adding images](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.00.32.png)
+
+## Background
+
+1. Click on the background image icon, that you just added to your project panel. Look at the **Inspector** panel (far right of the screen) and make sure your image is ```Texture Type: Sprite (2D and UI)```
+   ![Backdrop Texture Type](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.00.32.png)
+
 
    
 
