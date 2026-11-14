@@ -22,8 +22,10 @@
    ![Add Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.15.39.png) <br>
 3. In the **Hierarchy** Panel, rename the image item to "Background". **Hiint right-click**
    ![Rename image](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.23.02.png) <br>
-
-5. 
+4. Select your Background image in the **Hierarchy** Panel. In the **Inspector** panel stretch the background canvas
+   ![Stretch Canvas](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-13%20at%2019.38.05.png) <br>
+   
+6. 
 
 
    
