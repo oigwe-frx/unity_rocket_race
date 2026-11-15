@@ -9,6 +9,7 @@
 
 2. Rename Script <br>
    ![Rename Script](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.28.38.png)
+   <br>
 
 ## C# in Visual Studio
 1. In unity, double click on script icon - Visual Studio should open up and you can directly start writing the script in **C#**
@@ -25,6 +26,8 @@ using UnityEngine.InputSystem;
 Together, these lines give the script access to Unity’s basic game-development tools and its newer player-input system. They are usually placed at the top of the script.
 
    ![Import UnityEngine](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.52.03.png)
+  <br>
+  
 3. Define the initial rotation speed variable and value
 
   ```Start()``` is a Unity method that runs once, when the GameObject first becomes active at the beginning of the game.
@@ -41,7 +44,9 @@ It is commonly used to:
 <br/>
 
 ```void``` means that a method performs an action but does not return a value.
-```Start()``` runs an algorithm, but it does not send a value back to the code that ran it.```
+```Start()``` runs an algorithm, but it does not send a value back to the code that ran it.
+<br>
+
 ```
 void Start()
 {
