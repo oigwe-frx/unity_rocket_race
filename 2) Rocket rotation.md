@@ -26,6 +26,19 @@ Together, these lines give the script access to Unity’s basic game-development
 
    ![Import UnityEngine](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.52.03.png)
 3. Define the initial rotation speed variable and value
+
+  ```Start()``` is a Unity method that runs once, when the GameObject first becomes active at the beginning of the game.
+
+It is commonly used to:
+- Set starting values.
+- Find or connect game objects.
+- Place a character at its starting position.
+- Begin timers or other game processes.
+- void — The method does not return a value.
+- Start — The method’s Unity-recognized name.
+- () — Holds information passed into the method. Start() does not require any.
+- { } — Contains the code that runs when the game starts.
+<br/>
 ```
 // Define speed of the rotation
 public float rotationSpeed = 100.0f;
