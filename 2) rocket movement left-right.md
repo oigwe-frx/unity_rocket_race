@@ -1,8 +1,8 @@
 # Have your character rotate right when the right arrow key is pressed, and left when the left arrow key is pressed.
 
 ## Create MonoBehaviorScript
-
-  ![Creaate MonoBehaviorScript](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2001.45.49.png)
+<br>
+![Creaate MonoBehaviorScript](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2001.45.49.png)
 
 
 
