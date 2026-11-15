@@ -25,4 +25,18 @@ using UnityEngine.InputSystem;
 Together, these lines give the script access to Unity’s basic game-development tools and its newer player-input system. They are usually placed at the top of the script.
 
    ![Import UnityEngine](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.52.03.png)
+3. Define the initial rotation speed variable and value
+```
+// Define speed of the rotation
+public float rotationSpeed = 100.0f;
+```
+- ```// Define speed of the rotation``` — A comment explaining what the next line controls. Unity ignores comments when running the game.
+- ```public``` — Makes the variable visible and editable in Unity’s Inspector.
+- ```float``` — The variable’s data type. A float stores a number that can contain a decimal.
+- ```rotationSpeed``` — The variable’s name. The code can use this name whenever it needs the rocket’s rotation speed.
+- ```=``` — The assignment operator. It gives the variable a value.
+- ```100.0f``` — The variable’s starting value. The f tells C# to treat the number as a float.
+- ```;``` — Marks the end of the C# statement.
+Together, the line creates a public decimal-number variable named rotationSpeed, gives it a starting value of 100, and allows that value to be changed in Unity’s Inspector.
 
+   ![Import UnityEngine](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.52.03.png)
