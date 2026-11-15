@@ -12,7 +12,7 @@
    <br>
 
 3. Drag and drop your script icon from the **Project Panel** into the rocket sprite **Inspector** <br> **Tip:** Drop it over the ```Add Component``` button <br>
-   ![Rename Script](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.28.38.png)
+   ![Attach Script to Rocket](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2017.45.44.png)
    <br>
 
 ## C# in Visual Studio
