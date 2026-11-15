@@ -39,4 +39,4 @@ public float rotationSpeed = 100.0f;
 - ```;``` — Marks the end of the C# statement.
 Together, the line creates a public decimal-number variable named rotationSpeed, gives it a starting value of 100, and allows that value to be changed in Unity’s Inspector.
 
-   ![Import UnityEngine](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.52.03.png)
+   ![Define first variable - rotationSpeed](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2017.02.48.png)
