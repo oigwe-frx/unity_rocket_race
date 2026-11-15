@@ -39,6 +39,15 @@ It is commonly used to:
 - () — Holds information passed into the method. Start() does not require any.
 - { } — Contains the code that runs when the game starts.
 <br/>
+
+```void``` means that a method performs an action but does not return a value.
+```Start()``` runs an algorithm, but it does not send a value back to the code that ran it.```
+```
+void Start()
+{
+    Debug.Log("Game started!");
+}
+
 ```
 // Define speed of the rotation
 public float rotationSpeed = 100.0f;
