@@ -54,6 +54,7 @@ void Start()
 }
 
 ```
+```
 // Define speed of the rotation
 public float rotationSpeed = 100.0f;
 ```
@@ -64,6 +65,7 @@ public float rotationSpeed = 100.0f;
 - ```=``` — The assignment operator. It gives the variable a value.
 - ```100.0f``` — The variable’s starting value. The f tells C# to treat the number as a float.
 - ```;``` — Marks the end of the C# statement.
+
 Together, the line creates a public decimal-number variable named rotationSpeed, gives it a starting value of 100, and allows that value to be changed in Unity’s Inspector.
 
    ![Define first variable - rotationSpeed](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2017.02.48.png)
