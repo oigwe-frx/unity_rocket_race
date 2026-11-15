@@ -3,8 +3,9 @@
 ## Create MonoBehaviorScript
 <br>
 
-1. Create Script
+1. Create Script in Unity
 ![Creaate MonoBehaviorScript](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2001.45.49.png)
 
 
-
+2. Rename Script
+   Rename Script](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2001.45.49.png)
