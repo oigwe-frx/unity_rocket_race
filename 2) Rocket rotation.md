@@ -24,5 +24,5 @@ using UnityEngine.InputSystem;
 - ```;``` — Marks the end of each using statement.
 Together, these lines give the script access to Unity’s basic game-development tools and its newer player-input system. They are usually placed at the top of the script.
 
-   ![Rename Script](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.28.38.png)
+   ![Import UnityEngine](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2014.52.03.png)
 
