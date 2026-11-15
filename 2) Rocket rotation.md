@@ -79,7 +79,7 @@ Update() runs once during every frame of the game and continuously checks for ke
 
 Together, the code continuously checks the keyboard: A rotates the rocket in one direction, while D rotates it in the other direction.
 
-   ![Define first variable - rotationSpeed](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2017.34.44.png)
+   ![Update Rocket Rotation](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2018.12.11.png)
 
 
 
