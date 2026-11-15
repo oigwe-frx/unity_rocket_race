@@ -51,4 +51,35 @@ Together, the line creates a public decimal-number variable named rotationSpeed,
    ![Define first variable - rotationSpeed](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2017.34.44.png)
 
 4. Create the rotation movements that are triggered by key press
-5. 
+
+```void Update()
+{
+    if ((Keyboard.current != null) && Keyboard.current.aKey.isPressed)
+    {
+        transform.Rotate(0f, 0f, rotationSpeed * Time.deltaTime);
+    }
+
+    if ((Keyboard.current != null) && Keyboard.current.dKey.isPressed)
+    {
+        transform.Rotate(0f, 0f, -rotationSpeed * Time.deltaTime);
+    }
+}
+```
+
+Update() runs once during every frame of the game and continuously checks for keyboard input.
+- Keyboard.current != null — Confirms that Unity has detected a keyboard.
+- && — Means and. Both conditions must be true.
+- aKey.isPressed — Checks whether the A key is being held.
+- dKey.isPressed — Checks whether the D key is being held.
+- transform.Rotate() — Rotates the GameObject.
+- 0f, 0f — Prevent rotation on the X- and Y-axes.
+- rotationSpeed — Controls how quickly the rocket rotates.
+- -rotationSpeed — Rotates the rocket in the opposite direction.
+- Time.deltaTime — Keeps the rotation speed consistent across computers with different frame rates.
+
+Together, the code continuously checks the keyboard: A rotates the rocket in one direction, while D rotates it in the other direction.
+
+   ![Define first variable - rotationSpeed](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2017.34.44.png)
+
+
+
