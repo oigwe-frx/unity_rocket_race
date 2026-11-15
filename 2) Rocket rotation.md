@@ -30,30 +30,6 @@ Together, these lines give the script access to Unity’s basic game-development
   
 3. Define the initial rotation speed variable and value
 
-  ```Start()``` is a Unity method that runs once, when the GameObject first becomes active at the beginning of the game.
-
-It is commonly used to:
-- Set starting values.
-- Find or connect game objects.
-- Place a character at its starting position.
-- Begin timers or other game processes.
-- void — The method does not return a value.
-- Start — The method’s Unity-recognized name.
-- () — Holds information passed into the method. Start() does not require any.
-- { } — Contains the code that runs when the game starts.
-<br/>
-
-```void``` means that a method performs an action but does not return a value.
-```Start()``` runs an algorithm, but it does not send a value back to the code that ran it.
-<br>
-
-```
-void Start()
-{
-    Debug.Log("Game started!");
-}
-
-```
 ```
 // Define speed of the rotation
 public float rotationSpeed = 100.0f;
