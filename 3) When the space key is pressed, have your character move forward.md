@@ -22,3 +22,8 @@ This if statement moves the rocket forward while the spacebar is held down.
 - movementSpeed — Controls how quickly the rocket moves.
 - Time.deltaTime — Keeps the movement speed consistent across computers with different frame rates.
 As the rocket rotates, transform.right rotates with it. Therefore, pressing the spacebar moves the rocket in the direction its nose is currently pointing.
+
+    ![Space Key Movement](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-11-15%20at%2022.48.54.png)
+
+
+
