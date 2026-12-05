@@ -22,6 +22,8 @@
 
 ## Create a GameObject to control your Star Cloning/Spawning
 1) Create a new empty GameObject
+2) Create a new MonoBehavior Script and attach it to your GameObject'
+3) Open it in VS Code
 
 
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
