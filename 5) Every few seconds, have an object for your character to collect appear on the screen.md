@@ -8,11 +8,19 @@
 4) In the Inspector for the new star GameObject, add a **SpriteRender** component (Add Component > Rendering > SpriteRenderer. x
 5) In order for our star to interact w/ the rocket - add a **Box Collider 2D**. If you haven't yet, make sure your rocket has a Box Collider 2D. We do not need a RidgedBody.
   - **Knowledge Check**: What is the difference between a Box Collider 2D and a RidgedBody 2D, in Unity? a Box Collider 2D defines a rectangular shape for collision and trigger detection, while a Rigidbody 2D puts a GameObject under the 2D physics engine so it can move, react to forces like gravity, and update its Transform.
-6) Create a **MonoBehaviour Script** and add it to your star
+6) Create a **MonoBehaviour Script** and attach it to your star - rename it to starCollision
   - **Knowledge Check**: What is Start()?: Start() holds any code that will run the moment the script is called - it happens **once** per function call
   - **Knowledge Check**: What is Update()?: Update() holds any code that will run continually while the script is enabled.
 
-![Star Sprite](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%2006.57.42.png)
+![Star Sprite](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%2012.43.37%E2%80%AFPM.png)
+
+## Create a Pre-Fab
+1) From the Hierarchy, pull the Star GameObject down to the assets pane
+2) Delete the star pre-fab from the hierarchy
+
+## Create a GameObject to control your Star Cloning/Spawning
+1) Create a new empty GameObject
+
 
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
 
