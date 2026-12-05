@@ -39,6 +39,9 @@
 ![Cloning Too Quickly](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.48.09%E2%80%AFPM.png)
 
 
+4) To correct this, we will add a timer that controls the spawnrate
+- add variables for timer and spawnrate
+
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
 
 ```
