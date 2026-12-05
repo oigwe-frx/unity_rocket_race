@@ -31,6 +31,7 @@
 ![Step 1 Star Spawn](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.22.15%E2%80%AFPM.png)
 ![Step 1b Star Spawn](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.22.34%E2%80%AFPM.png)
 
+2) In the update use a unity function called Instantiate
 
 
 
