@@ -14,7 +14,7 @@
 
 ![Star Sprite](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%2012.43.37%E2%80%AFPM.png)
 
-## Create a Pre-Fab
+## Create a Pre-Fab (Pre fabricated)
 1) From the Hierarchy, pull the Star GameObject down to the assets pane
 2) Delete the star pre-fab from the hierarchy
 
