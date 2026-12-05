@@ -18,6 +18,8 @@
 1) From the Hierarchy, pull the Star GameObject down to the assets pane
 2) Delete the star pre-fab from the hierarchy
 
+![Star Sprite Pre-fab](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.00.44%E2%80%AFPM.png)
+
 ## Create a GameObject to control your Star Cloning/Spawning
 1) Create a new empty GameObject
 
