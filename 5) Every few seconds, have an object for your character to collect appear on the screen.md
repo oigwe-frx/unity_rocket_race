@@ -35,6 +35,9 @@
 
 ![Instantiate Star Spawn](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.32.24%E2%80%AFPM.png)
 
+3) But when you go back to the game preview - you will spot an issue
+![Cloning Too Quickly](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.48.09%E2%80%AFPM.png)
+
 
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
 
