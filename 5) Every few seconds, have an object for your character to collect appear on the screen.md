@@ -33,6 +33,7 @@
 
 2) In the update use a unity function called Instantiate
 
+![Instantiate Star Spawn](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.32.24%E2%80%AFPM.png)
 
 
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
