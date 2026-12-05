@@ -5,8 +5,9 @@
 1) Import your star sprite. Hint: Your sprite should be a ```.png```, as it needs to have a transparent background
 2) Create a new empty **GameObject** and rename it Star
   - **Knowledge Check**: What is a GameObject?: A GameObject is an invisible container that you can attach attributes to. Attributes like image, position, rotation.
-4) In the Inspector for the new star GameObject, add a **SpriteRender** component (Add Component > Rendering > SpriteRenderer)
-5) In order for our star to interact w/ the rocket - add a **Box Collider 2D**. If you haven't yet, make sure your rocket has a Box Collider 2D.
+4) In the Inspector for the new star GameObject, add a **SpriteRender** component (Add Component > Rendering > SpriteRenderer. x
+5) In order for our star to interact w/ the rocket - add a **Box Collider 2D**. If you haven't yet, make sure your rocket has a Box Collider 2D. We do not need a RidgedBody.
+  - **Knowledge Check**: What is the difference between a Box Collider 2D and a RidgedBody 2D, in Unity? a Box Collider 2D defines a rectangular shape for collision and trigger detection, while a Rigidbody 2D puts a GameObject under the 2D physics engine so it can move, react to forces like gravity, and update its Transform.
 6) Create a **MonoBehaviour Script** and add it to your star
   - **Knowledge Check**: What is Start()?: Start() holds any code that will run the moment the script is called - it happens **once** per function call
   - **Knowledge Check**: What is Update()?: Update() holds any code that will run continually while the script is enabled.
