@@ -43,7 +43,7 @@
 - add variables for timer and spawn rate
 ![Variables](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%201.57.45%E2%80%AFPM.png)
 
-
+- conditional
 
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
 
