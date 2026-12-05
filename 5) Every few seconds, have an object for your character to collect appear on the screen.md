@@ -11,6 +11,7 @@
   - **Knowledge Check**: What is Start()?: Start() holds any code that will run the moment the script is called - it happens **once** per function call
   - **Knowledge Check**: What is Update()?: Update() holds any code that will run continually while the script is enabled.
 
+![Star Sprite](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%2006.57.42.png)
 
 
-https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%2006.57.42.png
+
