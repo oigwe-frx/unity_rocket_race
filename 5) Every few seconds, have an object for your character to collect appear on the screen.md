@@ -4,8 +4,12 @@
 ## Add Star Sprite GameObject
 1) Import your star sprite. Hint: Your sprite should be a ```.png```, as it needs to have a transparent background
 2) Create a new empty **GameObject** and rename it Star
-- **Knowledge Check**: What is a GameObject?: A GameObject is an invisible container that you can attach attributes to. Attributes like image, position, rotation:
+  - **Knowledge Check**: What is a GameObject?: A GameObject is an invisible container that you can attach attributes to. Attributes like image, position, rotation.
 4) In the Inspector for the new star GameObject, add a **SpriteRender** component (Add Component > Rendering > SpriteRenderer)
 5) In order for our star to interact w/ the rocket - add a **Box Collider 2D**. If you haven't yet, make sure your rocket has a Box Collider 2D.
 6) Create a **MonoBehaviour Script** and add it to your star
+  - **Knowledge Check**: What is Start()?: Start() holds any code that will run the moment the script is called - it happens **once** per function call
+  - **Knowledge Check**: What is Update()?: Update() holds any code that will run continually while the script is enabled.
+
+
 
