@@ -13,5 +13,54 @@
 
 ![Star Sprite](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-05%20at%2006.57.42.png)
 
+https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
+
+```
+using UnityEngine;
+using UnityEngine.InputSystem;
+
+public class starSpawn : MonoBehaviour
+{
+
+    //reference to the pre-fab star
+
+    public float spawnRate = 2;
+
+    private float timer = 0;
+
+    public GameObject Star2;
+
+    // This script will simply instantiate the prefab when the game starts.
+    void Start()
+    {
+        // Instantiate at position (0, 0, 0) and zero rotation.
+        Instantiate(Star2, new Vector3(0, 0, 0), Quaternion.identity);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        if (timer < spawnRate) 
+        {
+            timer = timer + Time.deltaTime;
+        }
+        else 
+        {
+         Instantiate(Star2, GetRandomCameraPosition(), transform.rotation);
+         timer = 0;
+        }
+    }
+
+    private Vector2 GetRandomCameraPosition()
+    {
+        Vector2 viewportPos = new Vector2(Random.value, Random.value);
+        Vector3 worldPos = Camera.main.ViewportToWorldPoint(viewportPos);
+        return new Vector2(worldPos.x, worldPos.y);
+    }
+
+}
+```
+
+
 
 
