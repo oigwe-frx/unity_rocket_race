@@ -25,6 +25,10 @@
 2) Create a new MonoBehavior Script and attach it to your GameObject'
 3) Open it in VS Code
 
+## Spawner Scripting
+
+1) Start by making a reference to the prefab
+
 
 https://www.youtube.com/watch?v=XtQMytORBmM&t=969s
 
