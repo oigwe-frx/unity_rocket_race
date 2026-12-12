@@ -2,4 +2,4 @@
 
 ## Create Text Game Object
 
-https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-11%20at%2023.44.04.png
+![Text Game Object](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-11%20at%2023.44.04.png)
