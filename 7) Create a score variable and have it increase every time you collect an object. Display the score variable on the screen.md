@@ -12,6 +12,10 @@
 
 ![Text Customize](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-12%20at%2000.16.42.png)
 
+4. Create a new GameObject that will be used for score keeping (Logic Manager). Create a new MonoBehaviour Script and attach it to your object
+
+
+
 
 
 
