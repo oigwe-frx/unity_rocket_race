@@ -25,19 +25,20 @@ using UnityEngine;
 using UnityEngine.UI;
 
 
-public class logicScript : MonoBehaviour
+public class LogicScript : MonoBehaviour
 {
     public int playerScore;
     public Text scoreText;
 
     [ContextMenu("Increase Score")]
+    
 
-    public void addScore()
+    public void addScore(int score)
     {
         //function completes 2 tasks
 
         // 1. function must add 1 (+1) to the player's score
-        playerScore = playerScore + 1;
+        playerScore = playerScore + score;
 
         // 2. update the score text to reflect the numerical score change
         // ToString() converts the number to a string
