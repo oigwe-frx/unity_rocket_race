@@ -18,7 +18,33 @@
 
 
 
+5. Logic Manager Script
 
+```
+using UnityEngine;
+using UnityEngine.UI;
+
+
+public class logicScript : MonoBehaviour
+{
+    public int playerScore;
+    public Text scoreText;
+
+    [ContextMenu("Increase Score")]
+
+    public void addScore()
+    {
+        //function completes 2 tasks
+
+        // 1. function must add 1 (+1) to the player's score
+        playerScore = playerScore + 1;
+
+        // 2. update the score text to reflect the numerical score change
+        // ToString() converts the number to a string
+        scoreText.text = playerScore.ToString();  
+    }
+}
+```
 
 
 
