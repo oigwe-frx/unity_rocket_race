@@ -57,13 +57,13 @@ public class starSpawn : MonoBehaviour
 
     private float timer = 0;
 
-    public GameObject Star2;
+    public GameObject Star;
 
     // This script will simply instantiate the prefab when the game starts.
     void Start()
     {
         // Instantiate at position (0, 0, 0) and zero rotation.
-        Instantiate(Star2, new Vector3(0, 0, 0), Quaternion.identity);
+        Instantiate(Star, new Vector3(0, 0, 0), Quaternion.identity);
     }
 
     // Update is called once per frame
@@ -75,7 +75,7 @@ public class starSpawn : MonoBehaviour
         }
         else 
         {
-         Instantiate(Star2, GetRandomCameraPosition(), transform.rotation);
+         Instantiate(Star, GetRandomCameraPosition(), transform.rotation);
          timer = 0;
         }
     }
