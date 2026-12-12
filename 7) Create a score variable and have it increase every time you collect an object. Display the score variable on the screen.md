@@ -53,6 +53,34 @@ public class LogicScript : MonoBehaviour
 
 ![Star Child](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-12%20at%2004.35.32.png)
 
+8. Collision Script
+
+```\using UnityEngine;
+
+public class starCollision : MonoBehaviour
+{
+    public LogicScript logic;
+
+    void Start()
+    {
+
+        // Added quotation marks around "Logic"
+        logic = GameObject.FindGameObjectWithTag("Logic").GetComponent<LogicScript>();
+
+    }
+
+    private void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.layer == 3)
+        {
+            logic.addScore(1);
+        }
+    }
+}
+```
+
+9. Add a RidgedBody 2D to your rocket and set the BodyType to ``Kinematic``. Add a new Layer called Rocket
+
 
 
 
