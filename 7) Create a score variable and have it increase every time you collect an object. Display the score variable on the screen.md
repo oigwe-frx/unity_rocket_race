@@ -49,5 +49,8 @@ public class LogicScript : MonoBehaviour
 
 6. Add an empty child GameObject to your star PreFab, make it slightly bigger than the star.  Attach the collision script.
 
+![Star Child](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-12%20at%2003.52.22.png)
+
+
 
 
