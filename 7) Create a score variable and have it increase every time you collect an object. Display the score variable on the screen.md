@@ -6,7 +6,7 @@
 
 2. To make sure that your game looks the same across all devices, we must set the Canvas Scalar component to ``Scale with Screen Size``. Input a sensible screen size (ex: X = 1920  , Y = 1080)
 
-![Change Canvas Scale(https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-11%20at%2023.59.27.png)
+![Change Canvas Scale](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-11%20at%2023.59.27.png)
 
 
 
