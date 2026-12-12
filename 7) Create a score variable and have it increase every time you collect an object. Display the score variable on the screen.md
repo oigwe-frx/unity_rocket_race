@@ -81,6 +81,9 @@ public class starCollision : MonoBehaviour
 
 9. Add a RidgedBody 2D to your rocket and set the BodyType to ``Kinematic``. Add a new Layer called Rocket
 
+![Rocket](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-12%20at%2004.54.27.png)
+
+
 
 
 
