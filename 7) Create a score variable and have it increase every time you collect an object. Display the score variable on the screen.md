@@ -1,5 +1,7 @@
 # Create a score variable and have it increase every time you collect an object. Display the score variable on the screen.
 
-## Create Text Game Object
+1. Create Text Game Object
 
 ![Text Game Object](https://github.com/oigwe-frx/unity_rocket_race/blob/main/images/Screenshot%202026-12-11%20at%2023.44.04.png)
+
+2. To make sure that your game looks the same across all devices, we must set the Canvas Scalar component to ``Scale with Screen Size``. Input a sensible screen size (ex: X = 1920  , Y = 1080)
