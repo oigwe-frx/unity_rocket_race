@@ -47,6 +47,7 @@ public class LogicScript : MonoBehaviour
 }
 ```
 
+6. Add an empty child GameObject to your star PreFab, make it slightly bigger than the star.  Attach the collision script.
 
 
 
