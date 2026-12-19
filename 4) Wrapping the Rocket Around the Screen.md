@@ -92,7 +92,7 @@ In the simpler screen-wrap version, the rocket teleports the instant its **cente
 
 In this upgraded version, we measure the rocket's size first so it waits until its **entire sprite** leaves the screen before reappearing smoothly on the opposite side.
 
-## Complete Script (`rocketMovement.cs`)
+## Complete Script (`Rocket.cs`)
 
 ```csharp
 using UnityEngine;
