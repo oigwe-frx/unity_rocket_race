@@ -74,6 +74,8 @@ public class starCollision : MonoBehaviour
         if (collision.gameObject.layer == 3)
         {
             logic.addScore(1);
+            Destroy(gameObject); // Destroys the instantiated object itself
+
         }
     }
 }
