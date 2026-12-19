@@ -2,13 +2,13 @@
 
 To make the rocket teleport to the opposite side when it leaves the screen, we add a **screen-wrapping block** at the bottom of `Update()`. Instead of guessing pixel sizes, we let Unity's camera measure the screen using percentages from `0` to `1`.
 
-## Complete Script (`rocketMovement.cs`)
+## Complete Script (`Rocket.cs`)
 
 ```csharp
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class rocketMovement : MonoBehaviour
+public class Rocket : MonoBehaviour
 {
     public float rotationSpeed = 100.0f;
     public float movementSpeed = 5.0f;
@@ -98,7 +98,7 @@ In this upgraded version, we measure the rocket's size first so it waits until i
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-public class rocketMovement : MonoBehaviour
+public class Rocket : MonoBehaviour
 {
     public float rotationSpeed = 100.0f;
     public float movementSpeed = 5.0f;
